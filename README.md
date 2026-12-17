@@ -95,6 +95,13 @@ npx skills add gdfsdjj145/awesome-game-skill
 
 ---
 
+## Community-submitted playable games
+
+- **Skybound Press** · ✅ Playable · Edwin Chen (@cnedwin). An ink fox jumps across floating movable type and collects seals to print a letter.
+  - **Model and effort** · GPT-6.3 Astra (Ultra) for original models, rigs, procedural textures, shaders, lettering, and UI. Session mode, build time, and cost are not stated.
+  - **Engine and stack** · Egret Rebuild World3D / WebGL2.
+  - [Play in your browser](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [English showcase](https://cnedwin.github.io/PortedGamesEgret/?lang=en) · [Game source](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) · [Creator’s model credit](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3)
+
 ## 🧠 `GPT-6.3 Astra` Developer Cheat Sheet (Game-Dev Edition)
 
 Verified specs from `@OpenAI` ([launch](https://x.com/OpenAI/status/2131466959531442389)), `@OpenAIDevs` ([API/Codex](https://x.com/OpenAIDevs/status/2131467777986945381)), and `@ArtificialAnlys` ([benchmarks](https://x.com/ArtificialAnlys/status/2131467789378683090)):

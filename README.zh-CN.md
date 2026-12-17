@@ -95,6 +95,13 @@ npx skills add gdfsdjj145/awesome-game-skill
 
 ---
 
+## 社区投稿 · 可玩游戏
+
+- **云上活字局（Skybound Press）** · ✅ 可玩 · Edwin Chen（@cnedwin）。小墨狸跃过浮空活字，集齐印记后印出一封信。
+  - **模型与推理档位** · GPT-6.3 Astra（Ultra）参与原创模型、骨架、程序纹理、着色器、字标和界面制作。会话模式、耗时和费用未公布。
+  - **引擎与技术栈** · Egret Rebuild World3D / WebGL2。
+  - [在线试玩](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [英文展示页](https://cnedwin.github.io/PortedGamesEgret/?lang=en) · [游戏源码](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) · [作者模型用法记录](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3)
+
 ## 🧠 `GPT-6.3 Astra` 游戏开发避坑速查卡
 
 基于 `@OpenAI`（[官方主帖](https://x.com/OpenAI/status/2131466959531442389)）、`@OpenAIDevs`（[开发者帖](https://x.com/OpenAIDevs/status/2131467777986945381)）及 `@ArtificialAnlys`（[跑分与定价评测](https://x.com/ArtificialAnlys/status/2131467789378683090)）交叉核验：
